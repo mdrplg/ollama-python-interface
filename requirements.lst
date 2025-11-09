@@ -1,0 +1,9 @@
+annotated-types
+markdown-it-py
+prompt_toolkit
+pydantic_core
+typing_extensions
+typing-inspection
+rich
+ollama
+icecream

@@ -1,0 +1,14 @@
+#!/media/mdrplg/Chronos/ollama-interface/.ve14/bin/python
+
+import sys 
+from pathlib import Path
+addthis=Path('/media/mdrplg/Chronos/ollama-interface/qwen')
+sys.path.append(addthis.as_posix())
+
+from models import choose_model as chuze
+s=chuze()
+print(s)
+
+sys.path.remove(addthis.as_posix())
+
+
